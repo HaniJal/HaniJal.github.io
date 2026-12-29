@@ -20,8 +20,8 @@ export const about = {
   facts: [
     { name: 'Current role', value: 'Full Stack Developer Co-op, MEDIC' },
     { name: 'Based in', value: 'Toronto, Ontario' },
-    { name: 'Main stack', value: 'Python, FastAPI, C#/.NET, React, TypeScript' },
-    { name: 'Education', value: 'Software development diploma, 93% GPA' },
+    { name: 'Main stack', value: 'Python, FastAPI, React, TypeScript, Java, C#/.NET,' },
+    { name: 'Education', value: 'Software development diploma, 93.5% GPA' },
     { name: 'Doctorate', value: 'PhD, Mining Engineering' },
     { name: 'Certification', value: 'Azure Fundamentals (AZ-900)' },
   ],
@@ -149,7 +149,7 @@ export const skills = [
 ]
 
 export const education = [
-  { title: 'Advanced Diploma, Computer Systems Technology – Software Development', detail: 'Mohawk College, Hamilton, ON. GPA 93%' },
+  { title: 'Advanced Diploma, Computer Systems Technology – Software Development', detail: 'Mohawk College, Hamilton, ON. GPA 93.5%' },
   { title: 'Ph.D., Mining Engineering', detail: 'Shahrood University of Technology, Iran' },
 ]
 
