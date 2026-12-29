@@ -92,6 +92,12 @@ export const moreProjects = [
     tech: 'JavaScript, SVG, CSS',
     link: { text: 'Play the game', href: 'https://hanijal.github.io/Space-Invaders/' },
   },
+  {
+    title: 'Game of Life',
+    text: 'Conway’s Game of Life as a desktop app, with an animated grid that can be randomized.',
+    tech: 'Java, JavaFX',
+    link: { text: 'GitHub', href: 'https://github.com/HaniJal/Game-of-Life' },
+  },
 ]
 
 export const jobs = [
@@ -132,7 +138,7 @@ export const jobs = [
 ]
 
 export const skills = [
-  { group: 'Languages', items: 'Python, C#/.NET, TypeScript, JavaScript, Java, SQL' },
+  { group: 'Languages', items: 'Python, Java, C#/.NET, TypeScript, JavaScript, SQL' },  
   { group: 'Backend', items: 'FastAPI, Pydantic, SQLAlchemy (async), REST APIs, Node.js, Entity Framework, LINQ' },
   { group: 'Frontend', items: 'React, Remix, Vite, Tailwind CSS, Material UI, HTML, CSS' },
   { group: 'AI and data', items: 'RAG, LLM agents, Claude API (tool use), OpenAI Agents SDK, Gemini API, Qdrant, sentence-transformers, scikit-learn, pandas' },
