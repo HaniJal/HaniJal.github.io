@@ -149,7 +149,7 @@ export const skills = [
 ]
 
 export const education = [
-  { title: 'Advanced Diploma, Computer Systems Technology – Software Development', detail: 'Mohawk College, Hamilton, ON. GPA 93.5%' },
+  { title: 'Diploma, Computer Systems Technology – Software Development', detail: 'Mohawk College, Hamilton, ON. GPA 93.5%' },
   { title: 'Ph.D., Mining Engineering', detail: 'Shahrood University of Technology, Iran' },
 ]
 
